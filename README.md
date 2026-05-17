@@ -14,6 +14,8 @@ You start by creating a new activity called SplashActivity and define it as the 
 </activity>
 ```
 
+
+
 In res -> values -> styles.xml you create a new style with SplashTheme name and define an item called android:windowBackground that will be a drawable that you will create in the next step.
 
 ```
